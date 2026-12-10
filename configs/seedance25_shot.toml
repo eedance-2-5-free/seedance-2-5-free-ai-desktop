@@ -1,0 +1,12 @@
+[model]
+id = "bytedance-seedance-2.5"
+endpoint = "jimeng-dreamina"
+max_duration_sec = 30
+native_audio_video = true
+
+[references]
+max_images = 30
+max_videos = 10
+max_audio = 10
+workspace_cap = 50
+camera_blockout_3d = true

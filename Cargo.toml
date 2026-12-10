@@ -1,0 +1,9 @@
+[package]
+name = "seedance-2-5-desktop"
+version = "2.5.1"
+edition = "2021"
+description = "Multimodal reference and 30-second shot validator for ByteDance Seedance 2.5"
+
+[[bin]]
+name = "seedance25-cli"
+path = "src/main.rs"
